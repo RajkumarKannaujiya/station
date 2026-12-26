@@ -1,0 +1,8 @@
+{
+  "name": "Mahadev Laundry Surat",
+  "short_name": "Mahadev Laundry",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B192C",
+  "theme_color": "#0B192C"
+}
